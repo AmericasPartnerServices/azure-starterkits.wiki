@@ -1,11 +1,7 @@
-Are your consultants equipped to offer your customers a connected, comprehensive set of cloud solutions, including Microsoft Azure, with an unmatched breadth and depth of capabilities – from platform to productivity apps and solutions? 
+The Partner Technical Services team can help you accelerate the sales cycle of Microsoft solution through Azure Starter Kit: Technical Presales offerings.
 
-As part of your Microsoft Partner Network core benefits, you can access technical services to help enable your consultants to win more deals, accelerate deployment, and increase consumption through technical training and personalized assistance. 
+The Azure Technical Presales Starter Kit is a package offering designed to accelerate the sale and business opportunity with Microsoft Azure solutions through one-to-one sessions with Azure experts. Partners will receive a bill of materials to get support and recommendations for the most common usage scenarios with Azure. 
 
-Act now! Learn how you can enable your consultants to:
+To see the course description and steps to schedule one-to-one technical presales assistance, please click on the link below:
 
-•Win more deals
-•Accelerate deployment and increase consumption
- 
-http://aka.ms/PartnerTechnicalServicesAzure
- 
+https://support.microsoft.com/en-us/kb/2973481
